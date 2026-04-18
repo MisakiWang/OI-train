@@ -1,0 +1,1 @@
+{"name":"Local: 二维凸包","url":"c:\\Users\\35462\\Desktop\\编程\\模板\\二维凸包.cpp","tests":[{"id":1729405092932,"input":"3\n1 2\n2 1\n3 3","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\35462\\Desktop\\编程\\模板\\二维凸包.cpp","group":"local","local":true}
